@@ -36,7 +36,7 @@ export default function AdminCharts({ data }) {
       </div>
 
       {/* BAR CHART */}
-      <div className="bg-white p-4 rounded-xl shadow">
+      <div className="bg-white border-none p-4 rounded-xl shadow">
         <h2 className="text-lg font-bold mb-2">Counts Comparison</h2>
         <ResponsiveContainer width="100%" height={250}>
           <BarChart data={pieData}>
